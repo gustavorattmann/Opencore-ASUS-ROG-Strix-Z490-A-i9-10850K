@@ -30,11 +30,11 @@ Outro ajuste necessário é adicionar uma SMBIOS válida para permitir que algum
 
 ## Versão do Opencore
 
-1.0.7
+1.0.8
 
 ## Minha Versão do Mac
 
-Tahoe (26.6.2)
+Tahoe (26.7.1)
 
 ## Versão mínima compatível com Mac
 
@@ -53,7 +53,7 @@ Monterey (12.1)
 - HD Western Digital 1Tb 3,5" (Backup)
 - Water Cooler: Gigabyte Gaming 360
 - Controlador de fan: Hub Controller Round5
-- Gabinete: Lian Li Lancool 207 RX
+- Gabinete: Lian Li Lancool RX 207
 
 ## Programas essenciais
 
