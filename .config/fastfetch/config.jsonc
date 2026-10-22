@@ -1,0 +1,130 @@
+// Inspired by Catnap — Hackintosh Edition v2
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "builtin",
+    "source": "macos",
+    "padding": {
+      "top": 1,
+      "right": 4,
+      "left": 2
+    }
+  },
+  "display": {
+    "separator": "  "
+  },
+  "modules": [
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[90m┌────────────────────────────Hardware────────────────────────────┐"
+    },
+    {
+      "type": "host",
+      "key": "├ \uf179",
+      "keyColor": "green"
+    },
+    {
+      "type": "cpu",
+      "key": "├ \uf2db",
+      "keyColor": "green"
+    },
+    {
+      "type": "gpu",
+      "key": "├ \uf26c",
+      "keyColor": "green"
+    },
+    {
+      "type": "display",
+      "key": "├ \uf108",
+      "keyColor": "green"
+    },
+    {
+      "type": "disk",
+      "key": "├ \uf0a0",
+      "keyColor": "green"
+    },
+    {
+      "type": "memory",
+      "key": "├ \uf233",
+      "keyColor": "green"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[90m└────────────────────────────────────────────────────────────────┘"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[90m┌────────────────────────────Software────────────────────────────┐"
+    },
+    {
+      "type": "command",
+      "key": "├ \uf179",
+      "keyColor": "blue",
+      "text": "echo \"macOS $(sw_vers -productVersion) ($(sw_vers -buildVersion))\""
+    },
+    {
+      "type": "kernel",
+      "key": "├ \uf085",
+      "keyColor": "blue"
+    },
+    {
+      "type": "command",
+      "key": "├ \uf1fc",
+      "keyColor": "blue",
+      "text": "defaults read -g AppleInterfaceStyle 2>/dev/null || echo Light"
+    },
+    {
+      "type": "terminal",
+      "key": "├ \uf120",
+      "keyColor": "blue"
+    },
+    {
+      "type": "terminalfont",
+      "key": "├ \uf031",
+      "keyColor": "blue"
+    },
+    {
+      "type": "packages",
+      "key": "├ \uf1b2",
+      "keyColor": "blue"
+    },
+    {
+      "type": "font",
+      "key": "├ \uf031",
+      "keyColor": "blue"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[90m└────────────────────────────────────────────────────────────────┘"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[90m┌──────────────────────Age / Uptime / Update─────────────────────┐"
+    },
+    {
+      "type": "command",
+      "key": "├ \uf073",
+      "keyColor": "magenta",
+      "text": "echo $(( ($(date +%s) - $(stat -f %B /var/db/.AppleSetupDone 2>/dev/null || echo $(date +%s))) / 86400 )) days"
+    },
+    {
+      "type": "uptime",
+      "key": "├ \uf017",
+      "keyColor": "magenta"
+    },
+    {
+      "type": "command",
+      "key": "├ \uf021",
+      "keyColor": "magenta",
+      "text": "brew outdated --quiet 2>/dev/null | wc -l | tr -d ' ' | xargs echo 'out:'"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[90m└────────────────────────────────────────────────────────────────┘"
+    },
+    "break"
+  ]
+}
