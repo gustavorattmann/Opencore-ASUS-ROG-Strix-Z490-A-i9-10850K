@@ -34,7 +34,7 @@ Outro ajuste necessário é adicionar uma SMBIOS válida para permitir que algum
 
 ## Minha Versão do Mac
 
-Tahoe (26.7.1)
+Tahoe (26.7.3)
 
 ## Versão mínima compatível com Mac
 

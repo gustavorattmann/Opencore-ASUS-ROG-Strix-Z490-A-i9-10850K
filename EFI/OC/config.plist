@@ -170,7 +170,21 @@
 			<key>PciRoot(0x0)/Pci(0x2,0x0)</key>
 			<dict>
 				<key>AAPL,ig-platform-id</key>
-				<data>AACbPg==</data>
+				<data>BwCbPg==</data>
+				<key>device-id</key>
+				<data>mz4AAA==</data>
+				<key>enable-metal</key>
+				<data>AQAAAA==</data>
+				<key>enable-hdmi-dividers-fix</key>
+				<data>AQAAAA==</data>
+				<key>enable-hdmi20</key>
+				<data>AQAAAA==</data>
+				<key>enable-max-pixel-clock-override</key>
+				<data>AQAAAA==</data>
+				<key>force-online</key>
+				<data>AQAAAA==</data>
+				<key>AAPL01,override-no-connect</key>
+				<data>AP///////wAGs0yqtWkPADQjAQOAPCJ4KlwlrVFGqCcJUFQlSgCBQIGAgcCpQNHAAQEBAQEBVl4AoKCgKVAwIDUAVVAhAAAaAAAA/QAwkB7mPAAKICAgICAgAAAA/ABWRzI3QVFNRTVGCiAgAAAA/wBXOExNVEYxMDE3MDMKAQACA2Tx4ngCUwEDAhIREwQgISIfkEA/XV5fYGEjCQcHgwEAAG0DDAAQADhEIABgAQIDathdxAF4gAMCMJDjBceB5A8AAAbmBgUBYWECdBoAAAMBMJDwAAAAAACQAAAAAAAA4gDqb8IAoKCgVVAwIDUAVVAhAAAaAAAAAAAAAAAARgIDBPFx4gCgoKAoUDAgNQBVUCEAABpah4CgcDhNQDAgNQBVUCEAABoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABb</data>
 				<key>framebuffer-patch-enable</key>
 				<data>AQAAAA==</data>
 				<key>framebuffer-stolenmem</key>
@@ -183,30 +197,22 @@
 				<data>AwAAAA==</data>
 				<key>framebuffer-con0-enable</key>
 				<data>AQAAAA==</data>
-				<key>framebuffer-con0-type</key>
+				<key>framebuffer-con0-busid</key>
 				<data>AAAAAA==</data>
+				<key>framebuffer-con0-type</key>
+				<data>AAQAAA==</data>
 				<key>framebuffer-con1-enable</key>
 				<data>AQAAAA==</data>
+				<key>framebuffer-con1-busid</key>
+				<data>BQAAAA==</data>
 				<key>framebuffer-con1-type</key>
-				<data>AAQAAA==</data>
+				<data>AAgAAA==</data>
 				<key>framebuffer-con2-enable</key>
 				<data>AQAAAA==</data>
 				<key>framebuffer-con2-busid</key>
-				<data>AgAAAA==</data>
+				<data>BAAAAA==</data>
 				<key>framebuffer-con2-type</key>
 				<data>AAgAAA==</data>
-				<key>framebuffer-con2-flags</key>
-				<data>QAEAAA==</data>
-				<key>enable-hdmi20</key>
-				<data>AQAAAA==</data>
-				<key>enable-max-pixel-clock-override</key>
-				<data>AQAAAA==</data>
-				<key>enable-metal</key>
-				<data>AQAAAA==</data>
-				<key>force-online</key>
-				<data>AQAAAA==</data>
-				<key>igfxonln</key>
-				<data>AQAAAA==</data>
 				<key>hda-gfx</key>
 				<string>onboard-1</string>
 			</dict>
@@ -856,7 +862,7 @@
 				<key>SystemAudioVolume</key>
 				<data>Rg==</data>
 				<key>boot-args</key>
-				<string>-amfipassbeta revpatch=sbvmm e1000=1</string>
+				<string>-amfipassbeta revpatch=sbvmm e1000=1 igfxonln=1 igfxagdc=0 -igfxhdmidivs</string>
 				<key>csr-active-config</key>
 				<data>AwgAAA==</data>
 				<key>prev-lang:kbd</key>
